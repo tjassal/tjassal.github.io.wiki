@@ -16,7 +16,9 @@ Don't crop images - the theme's style is set to turn a normal photo into a banne
 
 ### Social buttons:
 Solution - download my own socials.html (rename it) and call it where I want it. Duplicate it for each person and rename it accordingly. Don't use the themes built in social buttons. 
-Get academic icons and font awesome. Don't use the built in socials in the theme (I don't want them in the header anyway). Then create a separate .html file that is called for each person (e.g. socials-Tim.html). Note: Josh did his in html. I need to call an html file from md. 
+Get academic icons and font awesome. Don't use the built in socials in the theme (I don't want them in the header anyway). Then create a separate .html file that is called for each person (e.g. socials-Tim.html). Note: Josh did his in html. I need to call an html file from md.
+
+Alternatively, see Kara's site and try to duplicate without using socials as a header. 
 
 ### Lab notebook:
 I can't figure out how to add text at below the last post at the bottom of the page. 
