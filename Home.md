@@ -22,3 +22,6 @@ Alternatively, see Kara's site and try to duplicate without using socials as a h
 
 ### Lab notebook:
 I can't figure out how to add text at below the last post at the bottom of the page. 
+
+#Tab order (I can include more with the lab log):
+About   Lab Notebook   Research   Publications   Teaching   Contact
