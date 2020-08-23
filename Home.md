@@ -25,3 +25,10 @@ I can't figure out how to add text at below the last post at the bottom of the p
 
 #Tab order (I can include more with the lab log):
 About   Lab Notebook   Research   Publications   Teaching   Contact
+
+### Convert html to md (from wordpress.org archive)
+can batch download files at:
+https://cloudconvert.com/html-to-md
++rename files to what they will be called in gitpages
++find photos and update names
++clean out all of the WP junk in each post, or paste into a clean md file
