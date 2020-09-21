@@ -32,3 +32,6 @@ https://cloudconvert.com/html-to-md
 +rename files to what they will be called in gitpages
 +find photos and update names
 +clean out all of the WP junk in each post, or paste into a clean md file
+
+##comments
+I have disqus up and running on all posts. However, it's not pulling in my old comments yet. Check back on clusterR post (there might be a lag to associate with it). 
