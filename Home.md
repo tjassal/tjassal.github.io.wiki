@@ -42,6 +42,6 @@ I have disqus up and running on all posts. However, it's not pulling in my old c
 I attempted to add a dynamic sitemap thru jekyll. However, I don't think that worked, so I added a manual sitemap.xml.
 I was able to get this configured with static urls for my pages and a dynamic link for my posts. 
 See https://assallab.org/sitemap.xml to see all of the urls that are being crawled. 
-However, when I check the Google Search Console for analytics, it says there is a general error (web search suggests my page might be blocking the googlebot). However, the date is from 9/30/20, so it could be delayed. Check back in a few weeks. 
+However, when I check the Google Search Console for analytics, it says there is a general error (web search suggests my page might be blocking the googlebot). However, the date is from 9/30/20, so it could be delayed. Check back in a few weeks. **Later in the day, I checked and it worked! Site map successfully processed!**
 
 For what it's worth, I can find an individual post on google using "assal lab venice", but I cannot find my research page using "assal lab research". This will be a good test. Or maybe it's because it's so easy to find in the search with those phrases. Hmm: "assal lab pubs" works. Keep an eye on this. 
