@@ -20,7 +20,7 @@ Get academic icons and font awesome. Don't use the built in socials in the theme
 
 Alternatively, see Kara's site and try to duplicate without using socials as a header. 
 
-**Solution: ** I was able to get the academicicons to work, but not the font awesome. So I use separate code and thumbnail pics to generate the email, twitter, github icons, then add in the academicicons. To do this for other lab members, copy the code on people.md and set the addresses. If they also have academic icons, I need to create a separate socials-Person.html page (based on socials-Tim.html). 
+**Solution: ** I was able to get the academicicons to work, but not the font awesome. So I use separate code and thumbnail pics to generate the email, twitter, github icons, then add in the academicicons. To do this for other lab members, copy the code on people.md and set the addresses. If they also have academic icons, I need to create a separate socials-Person.html page (based on socials-Tim.html). Yes, this worked for Nick's socials. 
 
 ### Lab notebook:
 I can't figure out how to add text at below the last post at the bottom of the page. 
